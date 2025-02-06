@@ -33,11 +33,9 @@ It includes:
 ## 📌 **Documentation Sections**
 🔹 **[MVP Features](./MVP-Features)**  
 🔹 **[Redux State Shape](./Redux-State-Shape)**  
-🔹 **[API Documentation](./API-Documentation)**  
-🔹 **[Frontend Architecture](./Frontend-Architecture)**  
-🔹 **[Backend Architecture](./Backend-Architecture)**  
+🔹 **[API Documentation](./API-Documentation)**    
 🔹 **[Deployment Guide](./Deployment-Guide)**  
 
 ---
 ## **🚀 Get Started**
-Check the [Frontend Setup](./Frontend-Setup) and [Backend Setup](./Backend-Setup) to run the project locally.
+Check the README.md to run the project locally.
